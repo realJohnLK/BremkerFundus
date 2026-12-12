@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BremkerFundus.Core/BremkerFundus.Core.csproj" Id="36af1ec8-f01f-4489-8c1d-e999c5026816" />
+    <Project Path="src/BremkerFundus.Web/BremkerFundus.Web.csproj" Id="9b0237dd-1059-402c-9e5d-927fbba57c14" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/BremkerFundus.Tests/BremkerFundus.Tests.csproj" Id="c37c5212-8339-42d3-9305-b8bcda8c5c21" />
+  </Folder>
+</Solution>
